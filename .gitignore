@@ -1,0 +1,71 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Session/cache/temp
+session/
+temp/
+.cache/
+.auth_info.json
+.wwebjs_cache/
+
+# Debug/test files
+*.mp3
+*.webp
+*.tmp
+*.bak
+debug_*
+debug
+
+# Runtime data (may contain personal data)
+data/
+uploads/
+alerts.json
+schedules.json
+birthdays.json
+points.json
+autoresponder.json
+welcome.json
+polls.json
+portfolio.json
+warnings.json
+
+# Legacy image editing folders
+Instagram-Video-Downloader-API/
+Instagram-Video-Downloader-API/snapsave-downloader/
+imagechanger/
+ai-edit/
+public/
+public_backup/
+
+# Exclude VCS metadata folders
+*.git
+*.svn
+*.hg
+
+# Backups of malformed runtime JSON may contain private data.
+*.json.corrupt-*
+
+# Leftover temp files from atomic JSON writes
+*.json.*.tmp
+
+# PM2 runtime logs
+logs/pm2-error.log
+logs/pm2-out.log
+pm2-*.log
